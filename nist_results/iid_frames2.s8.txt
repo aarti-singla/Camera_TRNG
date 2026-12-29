@@ -1,0 +1,86 @@
+Opening file: 'frames2.s8.bin' (SHA-256 hash 51ed742fc93e045919560864cbd903fd4f58778ecc582cab55272640d3d0e687)
+Loaded 144000 samples of 4 distinct 2-bit-wide symbols
+Number of Binary samples: 288000
+
+*** Warning: data contains less than 1000000 samples ***
+
+Calculating baseline statistics...
+	Raw Mean: 1.337972
+	Median: 1.000000
+	Binary: false
+
+Literal MCV Estimate: mode = 47955, p-hat = 0.33302083333333332, p_u = 0.33621994336386968
+Bitstring MCV Estimate: mode = 158086, p-hat = 0.54890972222222223, p_u = 0.55129810419588843
+H_original: 1.572523
+H_bitstring: 0.859095
+min(H_original, 2 X H_bitstring): 1.572523
+Chi square independence
+	score = 7.162696
+	degrees of freedom = 12
+	p-value = 0.846677
+
+Chi square goodness of fit
+	score = 19.946130
+	degrees of freedom = 27
+	p-value = 0.833009
+
+** Passed chi square tests
+
+Literal Longest Repeated Substring results
+	P_col: 0.259907
+	Length of LRS: 19
+	Pr(X >= 1): 0.075874
+** Passed length of longest repeated substring test
+
+Beginning initial tests...
+
+Initial test results
+              excursion: 303.326
+     numDirectionalRuns: 89442
+     lenDirectionalRuns: 12
+  numIncreasesDecreases: 90633
+          numRunsMedian: 63939
+          lenRunsMedian: 31
+           avgCollision: 3.1854
+           maxCollision: 5
+         periodicity(1): 37563
+         periodicity(2): 37287
+         periodicity(8): 37647
+        periodicity(16): 37524
+        periodicity(32): 37390
+          covariance(1): 258209
+          covariance(2): 258407
+          covariance(8): 258429
+         covariance(16): 257651
+         covariance(32): 257391
+            compression: 38717
+
+Beginning permutation tests... these may take some time
+
+
+                statistic  C[i][0]  C[i][1]  C[i][2]
+----------------------------------------------------
+                excursion      10       0       6
+       numDirectionalRuns       6       0      30
+       lenDirectionalRuns       3       3       3
+    numIncreasesDecreases       9       0       6
+            numRunsMedian      12       0       6
+            lenRunsMedian       4       2      34
+             avgCollision      12       0       6
+             maxCollision       0       6       0
+           periodicity(1)       6       0      28
+           periodicity(2)      22       0       6
+           periodicity(8)       5       1      59
+          periodicity(16)       6       0       8
+          periodicity(32)      11       0       6
+            covariance(1)       6       0      28
+            covariance(2)       6       0      31
+            covariance(8)       6       0      55
+           covariance(16)       6       0       8
+           covariance(32)      14       0       6
+              compression      46       1       5
+(* denotes failed test)
+
+** Passed IID permutation tests
+
+exit 0 after 1s

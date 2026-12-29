@@ -1,0 +1,54 @@
+Opening file: 'frames.s8.bin' (SHA-256 hash f41b45abe47d8e043612badd6148ed6f8c68f0b58ba94eb9904bf6d8291b8daf)
+Loaded 144000 samples of 4 distinct 2-bit-wide symbols
+Number of Binary Symbols: 288000
+
+*** Warning: data contains less than 1000000 samples ***
+
+
+Running non-IID tests...
+
+Running Most Common Value Estimate...
+Bitstring MCV Estimate: mode = 157840, p-hat = 0.54805555555555552, p_u = 0.55044433695119332
+	Most Common Value Estimate (bit string) = 0.861331 / 1 bit(s)
+Literal MCV Estimate: mode = 47731, p-hat = 0.33146527777777779, p_u = 0.33466062712399325
+	Most Common Value Estimate = 1.579229 / 2 bit(s)
+
+Running Entropic Statistic Estimates (bit strings only)...
+Bitstring Collision Estimate: X-bar = 2.4628350065846858, sigma-hat = 0.49861898214563893, p = 0.6430399277042137
+	Collision Test Estimate (bit string) = 0.637020 / 1 bit(s)
+Bitstring Markov Estimate: P_0 = 0.54805555555555552, P_1 = 0.45194444444444448, P_0,0 = 0.57658119983020673, P_0,1 = 0.42341880016979327, P_1,0 = 0.51346035648432697, P_1,1 = 0.48653964351567303, p_max = 2.3340235508999827e-31
+	Markov Test Estimate (bit string) = 0.794976 / 1 bit(s)
+Bitstring Compression Estimate: X-bar = 5.1330098620278655, sigma-hat = 1.0561636614560992, p = 0.082567031372007493
+	Compression Test Estimate (bit string) = 0.599715 / 1 bit(s)
+
+Running Tuple Estimates...
+Bitstring t-Tuple Estimate: t = 16, p-hat_max = 0.579585190308747999488, p_u = 0.581954485825695311263
+Bitstring LRS Estimate: u = 17, v = 40, p-hat = 0.54384052641239788, p_u = 0.54623117489549655
+	T-Tuple Test Estimate (bit string) = 0.781022 / 1 bit(s)
+Literal t-Tuple Estimate: t = 7, p-hat_max = 0.338943071347736823995, p_u = 0.3421561410911099221366
+Literal LRS Estimate: u = 8, v = 19, p-hat = 0.29707358145027329, p_u = 0.3001754564357626
+	T-Tuple Test Estimate = 1.547273 / 2 bit(s)
+	LRS Test Estimate (bit string) = 0.872416 / 1 bit(s)
+	LRS Test Estimate = 1.736122 / 2 bit(s)
+
+Running Predictor Estimates...
+Bitstring MultiMCW Prediction Estimate: N = 287937, Pglobal' = 0.54814488390647087 (C = 157143) Plocal can't affect result (r = 22)
+	Multi Most Common in Window (MultiMCW) Prediction Test Estimate (bit string) = 0.867371 / 1 bit(s)
+Literal MultiMCW Prediction Estimate: N = 143937, Pglobal' = 0.33248061985115546 (C = 47397) Plocal can't affect result (r = 11)
+	Multi Most Common in Window (MultiMCW) Prediction Test Estimate = 1.588658 / 2 bit(s)
+Bitstring Lag Prediction Estimate: N = 287999, Pglobal' = 0.5381421418682456 (C = 154295) Plocal can't affect result (r = 21)
+	Lag Prediction Test Estimate (bit string) = 0.893941 / 1 bit(s)
+Literal Lag Prediction Estimate: N = 143999, Pglobal' = 0.2634880692569872 (C = 37513) Plocal = 0.2890165977312622 (r = 13)
+	Lag Prediction Test Estimate = 1.790776 / 2 bit(s)
+Bitstring MultiMMC Prediction Estimate: N = 287998, Pglobal' = 0.55014620358976285 (C = 157753) Plocal can't affect result (r = 22)
+	Multi Markov Model with Counting (MultiMMC) Prediction Test Estimate (bit string) = 0.862113 / 1 bit(s)
+Literal MultiMMC Prediction Estimate: N = 143998, Pglobal' = 0.33433111531813448 (C = 47683) Plocal can't affect result (r = 11)
+	Multi Markov Model with Counting (MultiMMC) Prediction Test Estimate = 1.580650 / 2 bit(s)
+Bitstring LZ78Y Prediction Estimate: N = 287983, Pglobal' = 0.5503830327740985 (C = 157813) Plocal can't affect result (r = 22)
+	LZ78Y Prediction Test Estimate (bit string) = 0.861492 / 1 bit(s)
+Literal LZ78Y Prediction Estimate: N = 143983, Pglobal' = 0.33452599306419067 (C = 47706) Plocal can't affect result (r = 11)
+	LZ78Y Prediction Test Estimate = 1.579810 / 2 bit(s)
+
+H_original: 1.547273
+H_bitstring: 0.599715
+min(H_original, 2 X H_bitstring): 1.199430

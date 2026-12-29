@@ -1,0 +1,15 @@
+# captures, samples and seeds: large, and published seeds are not secret
+*.raw
+*.bin
+seeds*.txt
+results/
+
+# compiled programs
+/qrng_cam
+/noise_vs_light
+*.dSYM/
+*.o
+
+.DS_Store
+.vscode/
+.env

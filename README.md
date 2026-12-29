@@ -67,3 +67,7 @@ A stronger test would use raw sensor data with fixed exposure and gain, taken in
 cc -O2 -Wall -Wextra -o noise_vs_light noise_vs_light.c -lm
 ./noise_vs_light frames.raw
 ```
+
+## License
+
+[MIT](LICENSE)
